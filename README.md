@@ -35,7 +35,7 @@ make migrate
 Create new migration:
 
 ```bash
-migrate create -ext sql -dir Internal/migrations -seq migration_name
+migrate create -ext sql -dir internal/migrations -seq migration_name
 ```
 
 ## Development
